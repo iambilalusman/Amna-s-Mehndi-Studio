@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <main style={{ background: theme.background, color: theme.text }}>
-      {/* <Navbar /> */}
+      <Navbar />
       <Hero />
       <About />
       <Services />
